@@ -1,35 +1,34 @@
-<p><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
+**简体中文**　/　[English](README.en.md)
 
-<a href="assets/human-ai-horizon.jpg"><img align="right" src="assets/human-ai-horizon-soft.jpg" width="50%" alt="人与 AI 并肩眺望山间日出：心有所向，行有所成。" /></a>
+![Changfeng · AI Lab，深圳。流动的节点连成无限符号。](assets/orbit.svg)
 
-### 你好，我是长风
+## 你好，我是长风
 
-常用名**长风**，现居深圳。在 GitHub 记录探索与实践，专注于大模型应用、Agent 工程与 AI 原生基础设施。
+我在深圳，做 AI 应用和智能体系统。我想弄清楚一件事，**一个人带着一支 AI 团队，能把多复杂的工作做完？**
 
-我相信，AI 的未来不只是让人更高效地使用工具，而是让人拥有自己的**数字分身**，构建能够自主协作、持续执行的**智能团队**。
+我从软件研发入手。假设我只写下一个需求，智能体能否分工实现、互相审查，在第二天交给我一份可以独立验证的结果？
 
-我持续探索从 LLM 应用开发、多智能体协作，到数字员工与 Managed Agents 的技术演进。
+### 01　正在建设
 
-<br clear="both" />
+**[Open Agent Systems ↗](https://github.com/Open-Agent-Systems)**　·　[访问官网](https://open-agent-systems.github.io/zh/)
 
-> **人定义方向，数字分身延伸能力，多智能体自主协作，机器持续创造价值。**
+我在这里探索可组合的智能体工具。一个具体目标是让负责验收的 Agent 换到全新的工作环境后，仍然能复现执行者的结果。
 
-### 核心探索方向
+### 02　技术图谱
 
-- **大模型与智能基础设施** — 大模型应用、上下文工程、长期记忆、模型能力与智能体运行时。
-- **多智能体系统** — Agent 编排、任务规划、技能体系、专业 Agent 协作与自主执行。
-- **数字分身与数字员工** — 个人知识与经验沉淀、数字分身、智能团队，以及 7×24 小时持续工作的能力。
-- **AI 原生研发工程** — Vibe Coding、Spec-Driven Development、Agentic Coding、AI Coding 与 AI Testing。
-- **Agent 运行基础设施** — Managed Agents、Agent Harness、Sandbox 隔离、云端执行环境与持久化工作空间。
+![记忆提供上下文，智能体规划任务，运行时负责执行，验收结果形成反馈。](assets/map.svg)
 
-### 我的技术理念
+- **记忆**　保留长期偏好，让只对当前任务有效的指令按时失效。
+- **协作**　明确谁来执行、谁来验收，以及交接时要带上哪些证据。
+- **运行**　把进度保存在沙箱之外，让中断的任务可以继续。
+- **验收**　把交付物和最初的需求逐条对照，将失败原因带回下一轮。
 
-我希望构建能够理解人的目标、承接人的意图、自主规划任务、协调多个智能体，并持续交付成果的数字化工作体系。
+### 03　实验笔记
 
-从**一个人使用 AI**，到**一个人拥有自己的数字分身**，再到**一个人指挥一支数字团队**——让人的创造力不再受限于时间，让智能持续延伸人的能力。
+**[测试跑完了，Agent 却掉线了 ↗](notes/resume.md)**
 
-### Open Agent Systems
+一篇关于任务恢复的设计示例。测试报告还能用吗？重试会不会发出两条评论？这两个判断需要不同的证据。
 
-正在建设，探索可组合的 AI 开发工具与基础能力，将上述理念逐步落到工程实践中。
+---
 
-[GitHub 组织](https://github.com/Open-Agent-Systems) · [组织官网](https://open-agent-systems.github.io/zh/)
+*心有所向，行有所成。*　 ·　 [公开动态](https://github.com/iShangZhi?tab=overview#js-contribution-activity)　 ·　 [代码仓库](https://github.com/iShangZhi?tab=repositories)

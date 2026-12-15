@@ -1,35 +1,34 @@
-<p><a href="README.md">简体中文</a> · <strong>English</strong></p>
+[简体中文](README.md)　/　**English**
 
-<a href="assets/human-ai-horizon.jpg"><img align="right" src="assets/human-ai-horizon-soft.jpg" width="50%" alt="A person and an AI companion looking toward a mountain sunrise." /></a>
+![Changfeng · AI Lab, Shenzhen. A network of moving lights traces an infinity symbol.](assets/orbit.svg)
 
-### Hi, I'm Changfeng
+## Hi, I’m Changfeng
 
-I'm Shangzhi Li, also known as **长风 (Changfeng)**, based in Shenzhen. I share my explorations and hands-on work on GitHub, focusing on LLM applications, agent engineering, and AI-native infrastructure.
+I’m Shangzhi Li (长风), an AI engineer based in Shenzhen. **How much can one person build with a team of AI agents?**
 
-I believe the future of AI goes beyond using tools more efficiently: it enables people to have their own **digital counterparts** and build **intelligent teams** that collaborate autonomously and keep work moving.
+I’m starting with software development. If I write a single requirement, can agents divide the work, review each other’s changes and hand me something I can independently verify the next morning?
 
-I explore the evolution from LLM applications and multi-agent collaboration to digital workers and Managed Agents.
+### 01　Currently building
 
-<br clear="both" />
+**[Open Agent Systems ↗](https://github.com/Open-Agent-Systems)**　·　[Website](https://open-agent-systems.github.io/)
 
-> **People set the direction. Digital counterparts extend their capabilities. Agents collaborate autonomously. Machines keep creating value.**
+I’m exploring how to build agent tools that work together. One goal is for a reviewer to reproduce another agent’s results in a fresh workspace.
 
-### Core areas of exploration
+### 02　Systems map
 
-- **LLMs and intelligent infrastructure** — LLM applications, context engineering, long-term memory, model capabilities, and agent runtimes.
-- **Multi-agent systems** — Agent orchestration, task planning, skill systems, specialist collaboration, and autonomous execution.
-- **Digital counterparts and digital workers** — Capturing personal knowledge and experience, building digital counterparts and intelligent teams, and exploring the ability to work around the clock.
-- **AI-native software engineering** — Vibe Coding, Spec-Driven Development, Agentic Coding, AI Coding, and AI Testing.
-- **Agent execution infrastructure** — Managed Agents, agent harnesses, sandbox isolation, cloud execution environments, and persistent workspaces.
+![Memory supplies context, agents plan, the runtime executes and evaluation feeds back into the next cycle.](assets/map.svg)
 
-### My technical philosophy
+- **Memory**　Keep lasting preferences and let task-specific instructions expire.
+- **Collaboration**　Define who builds, who reviews and what evidence changes hands.
+- **Runtime**　Save progress outside the sandbox so work can resume after interruptions.
+- **Evaluation**　Check the result against each requirement and carry failures into the next iteration.
 
-I aim to build a digital work system that understands people's goals and intent, plans tasks autonomously, coordinates multiple agents, and delivers results over time.
+### 03　Lab notes
 
-From **a person using AI**, to **a person with a digital counterpart**, to **a person directing a digital team**—extending human creativity beyond the limits of time, with intelligence that keeps expanding what people can do.
+**[The tests finished, but the agent went offline ↗](notes/resume.en.md)**
 
-### Open Agent Systems
+A design example about recovery. Can we reuse the report? Would a retry post a duplicate comment? Each decision needs different evidence.
 
-Building composable AI development tools and foundations, gradually putting these ideas into engineering practice.
+---
 
-[GitHub organization](https://github.com/Open-Agent-Systems) · [Website](https://open-agent-systems.github.io/)
+*Let purpose guide you. Let action define you.*　 ·　 [Activity](https://github.com/iShangZhi?tab=overview#js-contribution-activity)　 ·　 [Repositories](https://github.com/iShangZhi?tab=repositories)
