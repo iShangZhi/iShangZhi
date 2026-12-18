@@ -1,34 +1,37 @@
-**简体中文**　/　[English](README.en.md)
+![Changfeng · AI Lab，蓝紫色的丝带绕成无限符号。](assets/wind.svg)
 
-![Changfeng · AI Lab，深圳。流动的节点连成无限符号。](assets/orbit.svg)
+[English](README.en.md)
 
 ## 你好，我是长风
 
-我在深圳，做 AI 应用和智能体系统。我想弄清楚一件事，**一个人带着一支 AI 团队，能把多复杂的工作做完？**
+我在深圳做 AI 应用和智能体系统。
 
-我从软件研发入手。假设我只写下一个需求，智能体能否分工实现、互相审查，在第二天交给我一份可以独立验证的结果？
+**一个人带一支 AI 团队，能做到哪一步？**
 
-### 01　正在建设
+晚上，我写下一条需求。第二天早上，我希望能拿到一份可以亲手验证的改动，看到谁写了代码、谁做了审查，以及还有哪些问题没解决。
 
-**[Open Agent Systems ↗](https://github.com/Open-Agent-Systems)**　·　[访问官网](https://open-agent-systems.github.io/zh/)
+### [Open Agent Systems](https://github.com/Open-Agent-Systems)
 
-我在这里探索可组合的智能体工具。一个具体目标是让负责验收的 Agent 换到全新的工作环境后，仍然能复现执行者的结果。
+我在这里做智能体协作工具，最近在研究任务交接。只凭执行者留下的记录，另一个 Agent 能在全新的环境里复现结果吗？
 
-### 02　技术图谱
+<details>
+<summary>我怎么判断一次交接是否成功？</summary>
 
-![记忆提供上下文，智能体规划任务，运行时负责执行，验收结果形成反馈。](assets/map.svg)
+- **记忆**　保留长期偏好，让上一次任务的临时指令到期失效。
+- **分工**　记录谁来实现、谁来验收、双方要交接哪些证据。
+- **恢复**　把进度保存在沙箱外，换个环境也能接着做。
+- **验收**　逐条核对原始需求，把没通过的用例交回去修复。
 
-- **记忆**　保留长期偏好，让只对当前任务有效的指令按时失效。
-- **协作**　明确谁来执行、谁来验收，以及交接时要带上哪些证据。
-- **运行**　把进度保存在沙箱之外，让中断的任务可以继续。
-- **验收**　把交付物和最初的需求逐条对照，将失败原因带回下一轮。
+</details>
 
-### 03　实验笔记
+[访问项目官网 ↗](https://open-agent-systems.github.io/zh/)
 
-**[测试跑完了，Agent 却掉线了 ↗](notes/resume.md)**
+### 实验笔记
 
-一篇关于任务恢复的设计示例。测试报告还能用吗？重试会不会发出两条评论？这两个判断需要不同的证据。
+**[测试跑完了，Agent 却掉线了](notes/resume.md)**
+
+早上打开电脑，只看到一行 `tests passed`。可以跳过测试吗？再发一次评审评论，会不会重复？我用这个例子拆解恢复任务时的两个决定。
 
 ---
 
-*心有所向，行有所成。*　 ·　 [公开动态](https://github.com/iShangZhi?tab=overview#js-contribution-activity)　 ·　 [代码仓库](https://github.com/iShangZhi?tab=repositories)
+*心有所向，行有所成。*　 ·　 [动态](https://github.com/iShangZhi?tab=overview#js-contribution-activity)　 ·　 [仓库](https://github.com/iShangZhi?tab=repositories)
