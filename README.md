@@ -1,4 +1,4 @@
-![Changfeng · Let purpose guide you. Let action define you.](assets/wind.svg)
+![Changfeng · Where purpose leads, action follows.](assets/wind.en.svg)
 
 <p align="right"><sub>English　/　<a href="README.zh-CN.md">简体中文</a></sub></p>
 
