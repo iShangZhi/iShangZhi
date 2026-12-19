@@ -1,6 +1,7 @@
-![Changfeng · 心有所向，行有所成。](assets/wind.svg)
-
-<p align="right"><sub>简体中文　/　<a href="README.en.md">English</a></sub></p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wind.svg">
+  <img src="assets/wind.animated.svg" alt="Changfeng · 心有所向，行有所成。" width="1200">
+</picture>
 
 ### 你好，我是长风。
 
@@ -10,6 +11,7 @@
 
 ### Open Agent Systems
 
-构建开放、可互操作的智能体基础设施，贯穿智能体的构建、运行、协作与治理，探索人与智能体共同进化的组织形态。
+构建开放、可互操作的智能体基础设施，贯穿智能体的构建、运行、协作与治理，<br>
+探索人与智能体共同进化的组织形态。
 
-[Website ↗](https://open-agent-systems.github.io/zh/)　 · 　[GitHub ↗](https://github.com/Open-Agent-Systems)
+[项目官网 ↗](https://open-agent-systems.github.io/zh/)　·　[GitHub ↗](https://github.com/Open-Agent-Systems)　·　[English](README.en.md)
