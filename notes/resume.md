@@ -1,4 +1,4 @@
-[← 长风的主页](../README.md) · [English](resume.en.md)
+[← 长风的主页](../README.zh-CN.md) · [English](resume.en.md)
 
 # 测试跑完了，Agent 却掉线了
 
