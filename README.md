@@ -1,15 +1,15 @@
-![Changfeng · Where purpose leads, action follows.](assets/wind.en.svg)
+![Changfeng · 心有所向，行有所成。](assets/wind.svg)
 
-<p align="right"><sub>English　/　<a href="README.zh-CN.md">简体中文</a></sub></p>
+<p align="right"><sub>简体中文　/　<a href="README.en.md">English</a></sub></p>
 
-### Hi, I’m Changfeng.
+### 你好，我是长风。
 
-I focus on agent infrastructure and multi-agent collaboration, exploring the future of how people and AI agents work together.
+专注于 Agent 基础设施与多智能体协作，探索人与智能体共同工作的未来。
 
-I believe everyone will one day be able to shape their own team of AI agents and grow alongside it.
+我相信，未来每个人都可以拥有一支由自己定义、与自己共同成长的智能体团队。
 
 ### Open Agent Systems
 
-I’m building open, interoperable infrastructure for developing, running, and governing AI agents and enabling them to work together. I’m exploring how organizations can evolve as people and agents learn from one another.
+构建开放、可互操作的智能体基础设施，贯穿智能体的构建、运行、协作与治理，探索人与智能体共同进化的组织形态。
 
-[Website ↗](https://open-agent-systems.github.io/)　 · 　[GitHub ↗](https://github.com/Open-Agent-Systems)
+[Website ↗](https://open-agent-systems.github.io/zh/)　 · 　[GitHub ↗](https://github.com/Open-Agent-Systems)

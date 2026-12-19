@@ -1,4 +1,4 @@
-[← Profile](../README.md) · [简体中文](resume.md)
+[← Profile](../README.en.md) · [简体中文](resume.md)
 
 # The tests finished, but the agent went offline
 
